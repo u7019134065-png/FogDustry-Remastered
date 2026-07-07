@@ -1,0 +1,18 @@
+{
+  "name": "fog-drill",
+  "type": "Drill",
+  "size": 2,
+  "tier": 2,
+  "drillTime": 220,
+  "warmupSpeed": 0.02,
+  "liquidBoostIntensity": 1.6,
+  "drawMineItem": true,
+  "category": "production",
+  "buildVisibility": "shown",
+  "requirements": [
+    "copper/60",
+    "lead/45",
+    "graphite/30"
+  ],
+  "research": "mechanical-drill"
+}

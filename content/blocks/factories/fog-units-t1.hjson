@@ -1,8 +1,6 @@
 name: fog-units-t1
 type: UnitFactory
 
-localizedName: FogUnits T1
-description: Produces basic FogDustry units.
 
 size: 3
 health: 450

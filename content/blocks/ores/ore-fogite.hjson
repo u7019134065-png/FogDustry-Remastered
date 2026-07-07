@@ -1,0 +1,8 @@
+{
+  "name": "ore-fogite",
+  "type": "OreBlock",
+  "itemDrop": "fogite",
+  "mapColor": "9ecfd6",
+  "variants": 3,
+  "research": "fogite"
+}

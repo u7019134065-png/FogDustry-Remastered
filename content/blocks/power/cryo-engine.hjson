@@ -1,0 +1,16 @@
+{
+  "name": "cryo-engine",
+  "type": "PowerGenerator",
+  "size": 3,
+  "health": 1600,
+  "powerProduction": 6,
+  "category": "power",
+  "buildVisibility": "shown",
+  "requirements": [
+    "copper/240",
+    "lead/180",
+    "silicon/120",
+    "titanium/50"
+  ],
+  "research": "fog-siphon"
+}

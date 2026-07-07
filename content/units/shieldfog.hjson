@@ -1,8 +1,6 @@
 name: shieldfog
 type: mech
 
-localizedName: ShieldFog
-description: A shielded frontline mech with a simple defensive field.
 
 health: 900
 hitSize: 14

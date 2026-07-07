@@ -1,8 +1,6 @@
 name: fog
 type: flying
 
-localizedName: Fog
-description: A balanced missile fighter.
 
 health: 420
 hitSize: 10

@@ -1,8 +1,6 @@
 name: fog-doom-launcher
 type: PowerTurret
 
-localizedName: FogDoomLauncher
-description: Power turret that launches an enormous missile with absurd blast damage.
 
 size: 7
 health: 12000

@@ -1,8 +1,6 @@
 name: fogkadze
 type: flying
 
-localizedName: FogKadze
-description: A multi-role upgrade with missiles, lightning and field support.
 
 health: 1500
 hitSize: 16

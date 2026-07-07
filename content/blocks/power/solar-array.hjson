@@ -1,0 +1,17 @@
+{
+  "name": "solar-array",
+  "type": "PowerGenerator",
+  "size": 4,
+  "health": 1700,
+  "powerProduction": 10,
+  "category": "power",
+  "buildVisibility": "shown",
+  "requirements": [
+    "copper/280",
+    "lead/240",
+    "silicon/180",
+    "graphite/120",
+    "glass/80"
+  ],
+  "research": "fusion-core"
+}

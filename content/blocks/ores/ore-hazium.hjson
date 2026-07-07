@@ -1,0 +1,8 @@
+{
+  "name": "ore-hazium",
+  "type": "OreBlock",
+  "itemDrop": "hazium",
+  "mapColor": "d07d4a",
+  "variants": 3,
+  "research": "hazium"
+}

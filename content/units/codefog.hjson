@@ -1,8 +1,6 @@
 name: codefog
 type: flying
 
-localizedName: CodeFog
-description: A protected transport craft with a limited payload bay and shield.
 
 health: 2200
 hitSize: 18

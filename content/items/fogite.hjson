@@ -1,0 +1,8 @@
+{
+  "name": "fogite",
+  "type": "Item",
+  "color": "9ecfd6",
+  "hardness": 0,
+  "alwaysUnlocked": true,
+  "research": "copper"
+}

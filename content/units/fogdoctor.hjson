@@ -1,8 +1,6 @@
 name: fogdoctor
 type: flying
 
-localizedName: FogDoctor
-description: A small flying support unit that repairs allies.
 
 health: 500
 hitSize: 10

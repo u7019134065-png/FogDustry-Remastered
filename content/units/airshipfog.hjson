@@ -1,8 +1,6 @@
 name: airshipfog
 type: flying
 
-localizedName: AirshipFog
-description: A very large aerial battleship built for terror and domination.
 
 health: 9000
 hitSize: 34

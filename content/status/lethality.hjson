@@ -1,8 +1,6 @@
 name: lethality
 type: StatusEffect
 
-localizedName: Lethality
-description: A delayed death effect.
 
 color: ff2d2d
 

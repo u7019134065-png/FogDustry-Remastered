@@ -1,0 +1,16 @@
+{
+  "name": "healing-dynamo",
+  "type": "PowerGenerator",
+  "size": 3,
+  "health": 1300,
+  "powerProduction": 5,
+  "category": "power",
+  "buildVisibility": "shown",
+  "requirements": [
+    "copper/240",
+    "lead/200",
+    "silicon/130",
+    "metaglass/60"
+  ],
+  "research": "fog-siphon"
+}

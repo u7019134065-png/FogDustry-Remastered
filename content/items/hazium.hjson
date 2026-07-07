@@ -1,0 +1,8 @@
+{
+  "name": "hazium",
+  "type": "Item",
+  "color": "d07d4a",
+  "hardness": 3,
+  "alwaysUnlocked": true,
+  "research": "copper"
+}

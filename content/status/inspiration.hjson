@@ -1,8 +1,6 @@
 name: inspiration
 type: StatusEffect
 
-localizedName: Inspiration
-description: Boosts speed, damage and durability.
 
 color: 8effd8
 

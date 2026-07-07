@@ -1,0 +1,8 @@
+{
+  "name": "gloomite",
+  "type": "Item",
+  "color": "6d5c98",
+  "hardness": 2,
+  "alwaysUnlocked": true,
+  "research": "copper"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ember-forge",
+  "type": "PowerGenerator",
+  "size": 3,
+  "health": 1500,
+  "powerProduction": 6,
+  "category": "power",
+  "buildVisibility": "shown",
+  "requirements": [
+    "copper/300",
+    "lead/260",
+    "silicon/180",
+    "pyratite/90"
+  ],
+  "research": "overpressure-reactor"
+}

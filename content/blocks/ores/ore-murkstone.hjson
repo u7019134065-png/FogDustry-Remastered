@@ -1,0 +1,8 @@
+{
+  "name": "ore-murkstone",
+  "type": "OreBlock",
+  "itemDrop": "murkstone",
+  "mapColor": "4d3b2f",
+  "variants": 3,
+  "research": "murkstone"
+}

@@ -1,8 +1,6 @@
 name: fog-reactor
 type: ConsumeGenerator
 
-localizedName: Fog Reactor
-description: Uses FogLiquid to generate strong power. Reactor-style explosion on destruction.
 
 size: 9
 health: 3000

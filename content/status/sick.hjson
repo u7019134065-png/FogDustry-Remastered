@@ -1,8 +1,6 @@
 name: sick
 type: StatusEffect
 
-localizedName: Sick
-description: Slows the target, weakens its damage and deals damage every 3 seconds.
 
 color: 7aa36b
 
