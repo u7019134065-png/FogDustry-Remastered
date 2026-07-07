@@ -1,0 +1,16 @@
+{
+  "name": "gravity-well",
+  "type": "PowerGenerator",
+  "size": 4,
+  "health": 1800,
+  "powerProduction": 7,
+  "category": "power",
+  "buildVisibility": "shown",
+  "requirements": [
+    "copper/360",
+    "lead/320",
+    "silicon/220",
+    "phase-fabric/70"
+  ],
+  "research": "overpressure-reactor"
+}

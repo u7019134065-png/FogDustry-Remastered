@@ -1,0 +1,8 @@
+{
+  "name": "murkstone",
+  "type": "Item",
+  "color": "4d3b2f",
+  "hardness": 4,
+  "alwaysUnlocked": true,
+  "research": "copper"
+}

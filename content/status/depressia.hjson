@@ -1,8 +1,6 @@
 name: depressia
 type: StatusEffect
 
-localizedName: Depressia
-description: A painful effect that drains health over time.
 
 color: 7a6b9c
 

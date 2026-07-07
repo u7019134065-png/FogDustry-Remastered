@@ -1,0 +1,8 @@
+{
+  "name": "ore-mistanium",
+  "type": "OreBlock",
+  "itemDrop": "mistanium",
+  "mapColor": "7cc9a7",
+  "variants": 3,
+  "research": "mistanium"
+}

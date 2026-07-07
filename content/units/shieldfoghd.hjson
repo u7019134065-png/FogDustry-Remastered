@@ -1,8 +1,6 @@
 name: shieldfoghd
 type: mech
 
-localizedName: ShieldFogHD
-description: A sturdier shield mech with improved field strength.
 
 health: 1700
 hitSize: 16

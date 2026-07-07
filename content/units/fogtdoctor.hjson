@@ -1,8 +1,6 @@
 name: fogtdoctor
 type: flying
 
-localizedName: FogTDoctor
-description: An upgraded doctor unit with better repairs and a light defense gun.
 
 health: 1100
 hitSize: 12

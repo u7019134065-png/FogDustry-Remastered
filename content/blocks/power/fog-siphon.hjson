@@ -1,0 +1,15 @@
+{
+  "name": "fog-siphon",
+  "type": "PowerGenerator",
+  "size": 3,
+  "health": 1400,
+  "powerProduction": 6,
+  "category": "power",
+  "buildVisibility": "shown",
+  "requirements": [
+    "copper/220",
+    "lead/180",
+    "silicon/120"
+  ],
+  "research": "fog-reactor"
+}

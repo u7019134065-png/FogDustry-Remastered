@@ -1,2 +1,3 @@
-// Load the shared death-explosion handler.
+// Load the shared unit explosion handler and generator logic.
 require("airshipfog");
+require("generators");

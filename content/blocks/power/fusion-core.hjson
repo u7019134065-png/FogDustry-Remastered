@@ -1,0 +1,16 @@
+{
+  "name": "fusion-core",
+  "type": "PowerGenerator",
+  "size": 4,
+  "health": 2800,
+  "powerProduction": 18,
+  "category": "power",
+  "buildVisibility": "shown",
+  "requirements": [
+    "copper/500",
+    "lead/420",
+    "silicon/260",
+    "thorium/160"
+  ],
+  "research": "thorium-reactor"
+}

@@ -1,8 +1,6 @@
 name: foglite
 type: flying
 
-localizedName: FogLite
-description: A lighter and cheaper fog fighter.
 
 health: 260
 hitSize: 8

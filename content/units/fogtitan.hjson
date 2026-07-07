@@ -1,8 +1,6 @@
 name: fogtitan
 type: mech
 
-localizedName: FogTitan
-description: A gigantic destroyer designed to break the front line.
 
 health: 12000
 hitSize: 32

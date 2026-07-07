@@ -1,0 +1,16 @@
+{
+  "name": "plague-emitter",
+  "type": "PowerGenerator",
+  "size": 3,
+  "health": 1400,
+  "powerProduction": 6,
+  "category": "power",
+  "buildVisibility": "shown",
+  "requirements": [
+    "copper/260",
+    "lead/220",
+    "silicon/160",
+    "spore-pod/90"
+  ],
+  "research": "fog-siphon"
+}

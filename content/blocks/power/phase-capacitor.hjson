@@ -1,0 +1,16 @@
+{
+  "name": "phase-capacitor",
+  "type": "PowerGenerator",
+  "size": 3,
+  "health": 1600,
+  "powerProduction": 8,
+  "category": "power",
+  "buildVisibility": "shown",
+  "requirements": [
+    "copper/320",
+    "lead/280",
+    "silicon/220",
+    "phase-fabric/110"
+  ],
+  "research": "solar-array"
+}

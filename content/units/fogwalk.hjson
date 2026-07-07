@@ -1,8 +1,6 @@
 name: fogwalk
 type: mech
 
-localizedName: FogWalk
-description: Heavy rocketeer that advances on sturdy ground legs.
 
 health: 1200
 hitSize: 20

@@ -1,0 +1,8 @@
+{
+  "name": "ore-gloomite",
+  "type": "OreBlock",
+  "itemDrop": "gloomite",
+  "mapColor": "6d5c98",
+  "variants": 3,
+  "research": "gloomite"
+}

@@ -1,8 +1,6 @@
 name: shieldfogrtx
 type: mech
 
-localizedName: ShieldFogRTX
-description: Advanced shield support mech with repair systems.
 
 health: 4200
 hitSize: 20

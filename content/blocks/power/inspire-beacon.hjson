@@ -1,0 +1,16 @@
+{
+  "name": "inspire-beacon",
+  "type": "PowerGenerator",
+  "size": 3,
+  "health": 1300,
+  "powerProduction": 5,
+  "category": "power",
+  "buildVisibility": "shown",
+  "requirements": [
+    "copper/240",
+    "lead/240",
+    "silicon/150",
+    "metaglass/80"
+  ],
+  "research": "overcharge-node"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "repair-pylon",
+  "type": "PowerGenerator",
+  "size": 4,
+  "health": 2200,
+  "powerProduction": 8,
+  "category": "power",
+  "buildVisibility": "shown",
+  "requirements": [
+    "copper/420",
+    "lead/360",
+    "silicon/240",
+    "phase-fabric/90"
+  ],
+  "research": "aegis-projector"
+}

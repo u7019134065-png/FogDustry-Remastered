@@ -1,8 +1,6 @@
 name: shieldfogrtxhd
 type: mech
 
-localizedName: ShieldFogRTXHD
-description: The final shield mech, tuned for maximum survivability.
 
 health: 6500
 hitSize: 22

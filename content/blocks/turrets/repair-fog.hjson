@@ -1,8 +1,6 @@
 name: repair-fog
 type: RepairTurret
 
-localizedName: RepairFog
-description: Repairs nearby damaged allied targets using plastanium support.
 
 size: 2
 health: 350

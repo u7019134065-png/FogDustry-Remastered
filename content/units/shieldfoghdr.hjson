@@ -1,8 +1,6 @@
 name: shieldfoghdr
 type: mech
 
-localizedName: ShieldFogHDR
-description: Heavy shield mech with a weapon mount for direct assaults.
 
 health: 2800
 hitSize: 18

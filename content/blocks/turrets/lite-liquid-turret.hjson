@@ -1,8 +1,6 @@
 name: lite-liquid-turret
 type: LiquidTurret
 
-localizedName: Lite-Liquid-Turret
-description: Liquid version of the Lite Turret. Boosted by different liquids.
 
 size: 3
 health: 550

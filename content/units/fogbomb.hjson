@@ -1,8 +1,6 @@
 name: fogbomb
 type: legs
 
-localizedName: FogBomb
-description: A superheavy assault walker that detonates on death.
 
 health: 5200
 hitSize: 26

@@ -1,0 +1,19 @@
+{
+  "name": "fog-drill-plus",
+  "type": "Drill",
+  "size": 3,
+  "tier": 4,
+  "drillTime": 140,
+  "warmupSpeed": 0.02,
+  "liquidBoostIntensity": 1.6,
+  "drawMineItem": true,
+  "category": "production",
+  "buildVisibility": "shown",
+  "requirements": [
+    "copper/160",
+    "lead/120",
+    "silicon/60",
+    "titanium/35"
+  ],
+  "research": "fog-drill"
+}

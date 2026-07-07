@@ -1,0 +1,16 @@
+{
+  "name": "storm-caller",
+  "type": "PowerGenerator",
+  "size": 3,
+  "health": 1500,
+  "powerProduction": 7,
+  "category": "power",
+  "buildVisibility": "shown",
+  "requirements": [
+    "copper/280",
+    "lead/220",
+    "silicon/180",
+    "thorium/50"
+  ],
+  "research": "fusion-core"
+}

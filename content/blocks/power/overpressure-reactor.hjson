@@ -1,0 +1,17 @@
+{
+  "name": "overpressure-reactor",
+  "type": "PowerGenerator",
+  "size": 4,
+  "health": 2600,
+  "powerProduction": 12,
+  "category": "power",
+  "buildVisibility": "shown",
+  "requirements": [
+    "copper/520",
+    "lead/420",
+    "silicon/260",
+    "thorium/180",
+    "phase-fabric/60"
+  ],
+  "research": "fusion-core"
+}

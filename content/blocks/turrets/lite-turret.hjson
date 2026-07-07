@@ -1,8 +1,6 @@
 name: lite-turret
 type: ItemTurret
 
-localizedName: Lite-Turret
-description: Compact multi-ammo turret.
 
 size: 3
 health: 500

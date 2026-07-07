@@ -1,0 +1,8 @@
+{
+  "name": "mistanium",
+  "type": "Item",
+  "color": "7cc9a7",
+  "hardness": 1,
+  "alwaysUnlocked": true,
+  "research": "copper"
+}
