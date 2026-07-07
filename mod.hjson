@@ -1,0 +1,7 @@
+name: "fogdustry"
+displayName: "FogDustry Remastered"
+author: "ЕЕее1406"
+description: "A remastered FogDustry mod with cleaned content and units."
+version: "1.0"
+minGameVersion: "153"
+hidden: false

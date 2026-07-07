@@ -1,0 +1,45 @@
+name: codefog
+type: flying
+
+localizedName: CodeFog
+description: A protected transport craft with a limited payload bay and shield.
+
+health: 2200
+hitSize: 18
+speed: 1.45
+accel: 0.07
+drag: 0.04
+armor: 4
+payloadCapacity: 120
+engineOffset: 7
+flying: true
+
+abilities: [
+  {
+    type: ForceFieldAbility
+    radius: 48
+    regen: 0.7
+    max: 2200
+    cooldown: 300
+  }
+]
+
+weapons: [
+  {
+    x: 0
+    y: 0
+    reload: 40
+    shootCone: 18
+    recoil: 0.5
+    bullet: {
+      type: BasicBulletType
+      damage: 20
+      speed: 3.8
+      lifetime: 42
+      width: 5
+      height: 7
+    }
+  }
+]
+
+research: fogbomb

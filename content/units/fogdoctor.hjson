@@ -1,0 +1,42 @@
+name: fogdoctor
+type: flying
+
+localizedName: FogDoctor
+description: A small flying support unit that repairs allies.
+
+health: 500
+hitSize: 10
+speed: 2.0
+accel: 0.09
+drag: 0.05
+armor: 1
+engineOffset: 4.5
+flying: true
+
+abilities: [
+  {
+    type: RepairFieldAbility
+    amount: 3.2
+    reload: 70
+    range: 70
+  }
+]
+
+weapons: [
+  {
+    type: RepairBeamWeapon
+    x: 0
+    y: -1
+    reload: 26
+    repairSpeed: 3.0
+    beamWidth: 0.7
+    targetUnits: true
+    targetBuildings: true
+    bullet: {
+      type: BulletType
+      maxRange: 75
+    }
+  }
+]
+
+research: foglite

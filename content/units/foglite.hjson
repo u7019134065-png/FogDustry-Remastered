@@ -1,0 +1,36 @@
+name: foglite
+type: flying
+
+localizedName: FogLite
+description: A lighter and cheaper fog fighter.
+
+health: 260
+hitSize: 8
+speed: 2.2
+accel: 0.09
+drag: 0.05
+armor: 1
+engineOffset: 4
+flying: true
+
+weapons: [
+  {
+    x: 0
+    y: 0
+    reload: 18
+    shootCone: 18
+    recoil: 0.8
+    bullet: {
+      type: BasicBulletType
+      damage: 14
+      speed: 4.2
+      lifetime: 38
+      width: 5
+      height: 7
+      status: sick
+      statusDuration: 60
+    }
+  }
+]
+
+research: fog
