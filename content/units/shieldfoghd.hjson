@@ -1,0 +1,25 @@
+name: shieldfoghd
+type: mech
+
+localizedName: ShieldFogHD
+description: A sturdier shield mech with improved field strength.
+
+health: 1700
+hitSize: 16
+speed: 0.74
+accel: 0.08
+drag: 0.13
+armor: 7
+rotateSpeed: 1.8
+
+abilities: [
+  {
+    type: ForceFieldAbility
+    radius: 34
+    regen: 0.75
+    max: 2200
+    cooldown: 220
+  }
+]
+
+research: shieldfog

@@ -1,0 +1,57 @@
+name: fogtdoctor
+type: flying
+
+localizedName: FogTDoctor
+description: An upgraded doctor unit with better repairs and a light defense gun.
+
+health: 1100
+hitSize: 12
+speed: 2.1
+accel: 0.09
+drag: 0.045
+armor: 3
+engineOffset: 5
+flying: true
+
+abilities: [
+  {
+    type: RepairFieldAbility
+    amount: 6
+    reload: 55
+    range: 90
+  }
+]
+
+weapons: [
+  {
+    type: RepairBeamWeapon
+    x: 0
+    y: -1
+    reload: 18
+    repairSpeed: 5.5
+    beamWidth: 0.85
+    targetUnits: true
+    targetBuildings: true
+    bullet: {
+      type: BulletType
+      maxRange: 95
+    }
+  }
+  {
+    x: 3
+    y: 0
+    reload: 20
+    shootCone: 20
+    recoil: 0.4
+    bullet: {
+      type: BasicBulletType
+      damage: 12
+      speed: 4.5
+      lifetime: 36
+      width: 4
+      height: 6
+    }
+  }
+]
+
+research: fogdoctor

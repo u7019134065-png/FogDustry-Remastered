@@ -1,0 +1,70 @@
+name: fogkadze
+type: flying
+
+localizedName: FogKadze
+description: A multi-role upgrade with missiles, lightning and field support.
+
+health: 1500
+hitSize: 16
+speed: 2.0
+accel: 0.08
+drag: 0.05
+armor: 4
+engineOffset: 6
+flying: true
+
+abilities: [
+  {
+    type: RepairFieldAbility
+    amount: 2.5
+    reload: 90
+    range: 80
+  }
+]
+
+weapons: [
+  {
+    x: -4
+    y: 1
+    reload: 30
+    shootCone: 20
+    recoil: 1
+    bullet: {
+      type: MissileBulletType
+      damage: 34
+      speed: 3.5
+      lifetime: 50
+      splashDamage: 18
+      splashDamageRadius: 16
+    }
+  }
+  {
+    x: 4
+    y: 1
+    reload: 26
+    shootCone: 22
+    recoil: 0.6
+    bullet: {
+      type: LightningBulletType
+      damage: 18
+      lightningLength: 12
+      lightningColor: ffef9a
+    }
+  }
+  {
+    type: RepairBeamWeapon
+    x: 0
+    y: -2
+    reload: 45
+    repairSpeed: 3.5
+    beamWidth: 0.8
+    targetUnits: true
+    targetBuildings: true
+    bullet: {
+      type: BulletType
+      maxRange: 90
+    }
+  }
+]
+
+research: fog

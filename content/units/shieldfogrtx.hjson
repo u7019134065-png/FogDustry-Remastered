@@ -1,0 +1,49 @@
+name: shieldfogrtx
+type: mech
+
+localizedName: ShieldFogRTX
+description: Advanced shield support mech with repair systems.
+
+health: 4200
+hitSize: 20
+speed: 0.64
+accel: 0.07
+drag: 0.14
+armor: 10
+rotateSpeed: 1.3
+
+abilities: [
+  {
+    type: ForceFieldAbility
+    radius: 46
+    regen: 1.3
+    max: 4200
+    cooldown: 180
+  }
+  {
+    type: RepairFieldAbility
+    amount: 4.5
+    reload: 80
+    range: 85
+  }
+]
+
+weapons: [
+  {
+    x: 5
+    y: 0
+    reload: 24
+    shootCone: 14
+    recoil: 0.9
+    bullet: {
+      type: BasicBulletType
+      damage: 24
+      speed: 4.5
+      lifetime: 40
+      width: 5
+      height: 7
+    }
+  }
+]
+
+research: shieldfoghdr

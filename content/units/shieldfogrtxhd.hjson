@@ -1,0 +1,31 @@
+name: shieldfogrtxhd
+type: mech
+
+localizedName: ShieldFogRTXHD
+description: The final shield mech, tuned for maximum survivability.
+
+health: 6500
+hitSize: 22
+speed: 0.58
+accel: 0.06
+drag: 0.15
+armor: 13
+rotateSpeed: 1.1
+
+abilities: [
+  {
+    type: ForceFieldAbility
+    radius: 54
+    regen: 1.8
+    max: 5500
+    cooldown: 160
+  }
+  {
+    type: RepairFieldAbility
+    amount: 6
+    reload: 60
+    range: 95
+  }
+]
+
+research: shieldfogrtx

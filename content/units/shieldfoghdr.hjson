@@ -1,0 +1,43 @@
+name: shieldfoghdr
+type: mech
+
+localizedName: ShieldFogHDR
+description: Heavy shield mech with a weapon mount for direct assaults.
+
+health: 2800
+hitSize: 18
+speed: 0.68
+accel: 0.07
+drag: 0.14
+armor: 9
+rotateSpeed: 1.5
+
+abilities: [
+  {
+    type: ForceFieldAbility
+    radius: 40
+    regen: 1.0
+    max: 3200
+    cooldown: 210
+  }
+]
+
+weapons: [
+  {
+    x: 5
+    y: 0
+    reload: 32
+    shootCone: 18
+    recoil: 1
+    bullet: {
+      type: BasicBulletType
+      damage: 28
+      speed: 4.2
+      lifetime: 42
+      width: 5
+      height: 7
+    }
+  }
+]
+
+research: shieldfoghd

@@ -1,0 +1,47 @@
+name: fogbomb
+type: legs
+
+localizedName: FogBomb
+description: A superheavy assault walker that detonates on death.
+
+health: 5200
+hitSize: 26
+speed: 0.5
+accel: 0.05
+drag: 0.16
+armor: 10
+rotateSpeed: 1.2
+deathExplosionEffect: dynamicExplosion
+
+legCount: 6
+legGroupSize: 3
+legLength: 24
+legSpeed: 0.09
+legForwardScl: 1.15
+legBaseOffset: 8
+legMoveSpace: 1.2
+legPairOffset: 2
+legLengthScl: 0.95
+legExtension: -6
+legStraightLength: 0.8
+
+weapons: [
+  {
+    x: 0
+    y: 0
+    reload: 48
+    shootCone: 12
+    recoil: 3
+    bullet: {
+      type: MissileBulletType
+      damage: 70
+      speed: 2.8
+      lifetime: 60
+      splashDamage: 50
+      splashDamageRadius: 30
+      incendAmount: 2
+    }
+  }
+]
+
+research: fogwalk

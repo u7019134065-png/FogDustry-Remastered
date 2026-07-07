@@ -1,0 +1,13 @@
+name: fogstorm
+type: Weather
+
+localizedName: FogStorm
+description: A cold fogstorm that blinds the battlefield and weakens exposed units.
+
+duration: 18000
+opacityMultiplier: 0.82
+status: sick
+statusDuration: 240
+statusAir: true
+statusGround: true
+hidden: false

@@ -1,0 +1,65 @@
+name: fogtitan
+type: mech
+
+localizedName: FogTitan
+description: A gigantic destroyer designed to break the front line.
+
+health: 12000
+hitSize: 32
+speed: 0.46
+accel: 0.05
+drag: 0.16
+armor: 14
+rotateSpeed: 0.9
+
+weapons: [
+  {
+    x: -10
+    y: 0
+    reload: 42
+    shootCone: 12
+    recoil: 2.2
+    bullet: {
+      type: MissileBulletType
+      damage: 90
+      speed: 2.8
+      lifetime: 70
+      splashDamage: 60
+      splashDamageRadius: 26
+    }
+  }
+  {
+    x: 10
+    y: 0
+    reload: 42
+    shootCone: 12
+    recoil: 2.2
+    bullet: {
+      type: MissileBulletType
+      damage: 90
+      speed: 2.8
+      lifetime: 70
+      splashDamage: 60
+      splashDamageRadius: 26
+    }
+  }
+  {
+    x: 0
+    y: 12
+    reload: 62
+    shootCone: 10
+    recoil: 3.5
+    bullet: {
+      type: BasicBulletType
+      damage: 180
+      speed: 4.2
+      lifetime: 80
+      width: 9
+      height: 12
+      splashDamage: 100
+      splashDamageRadius: 28
+    }
+  }
+]
+
+research: foglite
